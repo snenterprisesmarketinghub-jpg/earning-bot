@@ -5,7 +5,7 @@ from telegram import Update
 from telegram.ext import ApplicationBuilder, CommandHandler, ContextTypes
 
 TOKEN = os.environ.get("9236405388:AAE4zzIC1Ntd-6E_lJCCH_Ii6fx_PQvrrmg")
-
+TOKEN = os.environ.get("TOKEN")
 class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         self.send_response(200)
